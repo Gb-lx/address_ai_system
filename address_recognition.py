@@ -54,7 +54,8 @@ root.geometry("700x550")
 tk.Label(root, text="输入地址文本（如快递单、收货信息）：", font=("微软雅黑", 12)).place(x=20, y=20)
 text_input = tk.Text(root, width=80, height=8)
 text_input.place(x=20, y=50)
-text_input.insert(tk.END, "广东省东莞市寮步镇文昌路一号 刘梓钦 202335020628")
+text_input.insert(tk.END, "广东省东莞市寮步镇test
+")
 
 # 识别按钮
 btn_recognize = ttk.Button(root, text="🔍 开始地址识别", command=recognize_address)
